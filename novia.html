@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mi Amor</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        background: white;
+        padding: 25px;
+        border-radius: 20px;
+        max-width: 500px;
+        width: 90%;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        text-align: center;
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        color: #ff4d6d;
+        margin-bottom: 15px;
+    }
+
+    p {
+        color: #333;
+        line-height: 1.6;
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff4d6d;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e63950;
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 20px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Para ti mi amor</h1>
+
+    <button onclick="mostrarCarta()">Abrir carta</button>
+
+    <div id="carta" class="hidden">
+        <p>
+            Hola mi amor, si estas leyendo esto es porque todo me salio bien jajaja, esta carta es
+            para que tengas de recuerdo siempre para que te des cuenta de lo mucho que te amo y de lo importante que eres, aunque siempre estemos lejos aun asi NUNCA me voy a rendir para que lo nuestro funcione y podamos ser felices los dos juntos y nuestros hijitos, te escribo esto porque quiero de alguna manera agradecerte por lo que haces por mi que lo valoro demasiado, se que en persona será mucho mejor y cuando nos veamos en unos años voy a abrazarte y besarte mucho y obviamente vamos a hacer lo que mas nos gusta a los dos culiar todos los dias, en la mañana ,tarde y noche.. AJAJ es mentira mi amor, solo si quieres, pero eso es lo de menos admiro cada parte de ti.. y cada vez que te conozco te amoo cada vez mas y mas.. y como ultimo acto de amo como los dos amamos a bad bunny, te dedico sus canciones, es algo que nunca lo hice antes, espero te guste..
+        </p>
+    </div>
+</div>
+
+<script>
+    function mostrarCarta() {
+        document.getElementById("carta").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
